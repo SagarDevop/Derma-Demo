@@ -8,12 +8,13 @@ import SectionHeading from "@/components/ui/SectionHeading";
 import Button from "@/components/ui/Button";
 
 const services = [
-  "Invisalign / Braces",
-  "Root Canal Treatment",
-  "Dental Implants",
-  "Teeth Whitening",
-  "Smile Makeover",
-  "Laser Dentistry",
+  "Advanced Acne Treatment",
+  "Laser Skin Rejuvenation",
+  "Anti-Aging Therapy",
+  "Pigmentation Correction",
+  "Hydrafacial Therapy",
+  "Skin Allergy Treatment",
+  "Hair & Scalp Treatment",
   "General Checkup",
   "Other",
 ];

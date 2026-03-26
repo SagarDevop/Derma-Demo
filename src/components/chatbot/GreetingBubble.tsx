@@ -11,7 +11,7 @@ export default function GreetingBubble({ show, onDismiss }: { show: boolean, onD
     >
       <div className="relative bg-white p-4 rounded-2xl rounded-br-none shadow-xl border border-border w-56">
         <p className="text-sm font-medium text-foreground leading-tight">
-          Hi 👋 I&apos;m your Dental Assistant. How can I help you today?
+          Hi 👋 I&apos;m your SkinGlow Assistant. How can I help you today?
         </p>
         {/* Tail */}
         <div className="absolute -bottom-2 right-0 w-4 h-4 bg-white border-r border-b border-border rotate-45 transform origin-top-right shadow-[2px_2px_2px_rgba(0,0,0,0.05)]" />

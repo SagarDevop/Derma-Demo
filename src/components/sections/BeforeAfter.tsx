@@ -94,7 +94,7 @@ function ComparisonSlider({
             <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
               <path
                 d="M7 4L3 10L7 16M13 4L17 10L13 16"
-                stroke="#2563EB"
+                stroke="#C48A6A"
                 strokeWidth="2"
                 strokeLinecap="round"
                 strokeLinejoin="round"
@@ -117,44 +117,70 @@ function ComparisonSlider({
 }
 
 export default function BeforeAfter() {
+  const transformations = [
+    {
+      before: "/images/beforeafter/acne_before.png",
+      after: "/images/beforeafter/acne_after.png",
+      title: "Advanced Acne Therapy",
+      progress: "8 Weeks Progress",
+    },
+    {
+      before: "/images/beforeafter/pigment_before.png",
+      after: "/images/beforeafter/pigment_after.png",
+      title: "Pigmentation Correction",
+      progress: "12 Weeks Progress",
+    },
+    {
+      before: "/images/beforeafter/wrinkles_before.png",
+      after: "/images/beforeafter/wrinkles_after.png",
+      title: "Anti-Aging Treatment",
+      progress: "Single Session Result",
+    },
+    {
+      before: "/images/beforeafter/scars_before.png",
+      after: "/images/beforeafter/scars_after.png",
+      title: "Scar Reduction Therapy",
+      progress: "10 Weeks Progress",
+    },
+  ];
+
   return (
     <section id="results" className="py-20 lg:py-28 bg-gradient-to-b from-background to-white overflow-hidden">
       <Container>
         <SectionHeading
           title="Real Transformations"
-          subtitle="See the life-changing results our patients have experienced. Drag the slider to compare before and after."
+          subtitle="See the life-changing results of our specialized skin treatments. Drag the slider to compare before and after."
         />
 
-        <div className="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
-          >
-            <ComparisonSlider
-              beforeSrc="/images/beforeafter/1.png"
-              afterSrc="/images/beforeafter/11.png"
-              beforeAlt="Before smile transformation"
-              afterAlt="After smile transformation"
-              caption="Smile Makeover — Veneers & Whitening"
-            />
-          </motion.div>
-
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6, delay: 0.15 }}
-          >
-            <ComparisonSlider
-              beforeSrc="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=600&q=80"
-              afterSrc="https://images.unsplash.com/photo-1598256989800-fe5f95da9787?w=600&q=80"
-              beforeAlt="Before dental implant"
-              afterAlt="After dental implant"
-              caption="Dental Implants — Full Restoration"
-            />
-          </motion.div>
+        {/* Horizontal Scroll Container */}
+        <div className="relative -mx-4 px-4 overflow-x-auto hide-scrollbar cursor-grab active:cursor-grabbing pb-8">
+          <div className="flex gap-6 lg:gap-8 w-max">
+            {transformations.map((t, i) => (
+              <motion.div
+                key={i}
+                initial={{ opacity: 0, x: 50 }}
+                whileInView={{ opacity: 1, x: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.6, delay: i * 0.1 }}
+                className="w-[300px] sm:w-[400px] md:w-[450px] shrink-0"
+              >
+                <ComparisonSlider
+                  beforeSrc={t.before}
+                  afterSrc={t.after}
+                  beforeAlt={`Before ${t.title}`}
+                  afterAlt={`After ${t.title}`}
+                  caption={`${t.title} — ${t.progress}`}
+                />
+              </motion.div>
+            ))}
+          </div>
+        </div>
+        
+        {/* Scroll Indicator Tip */}
+        <div className="flex justify-center mt-4 sm:hidden">
+          <p className="text-xs text-muted flex items-center gap-2">
+            <span>← Swipe →</span>
+          </p>
         </div>
       </Container>
     </section>

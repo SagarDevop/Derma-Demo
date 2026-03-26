@@ -25,7 +25,7 @@ export default function ServiceCard({
       viewport={{ once: true, margin: "-30px" }}
       transition={{ duration: 0.5, delay: index * 0.1, ease: "easeOut" }}
       whileHover={{ y: -6, scale: 1.02 }}
-      className="group relative bg-white/70 backdrop-blur-md border border-white/30 rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 border-glow cursor-pointer"
+      className="group relative bg-white/70 backdrop-blur-md border border-white/30 rounded-3xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-300 border-glow cursor-pointer"
     >
       <div className="relative h-48 w-full overflow-hidden">
         <img

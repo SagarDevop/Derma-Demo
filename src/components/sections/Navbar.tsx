@@ -50,11 +50,11 @@ export default function Navbar() {
           <nav className="flex items-center justify-between h-18 lg:h-20">
             {/* Logo */}
             <a href="#home" className="flex items-center gap-2 group">
-              <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-primary to-secondary flex items-center justify-center">
-                <span className="text-white font-bold text-lg">D</span>
+              <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-primary to-primary-dark flex items-center justify-center">
+                <span className="text-white font-bold text-lg">S</span>
               </div>
               <span className="text-xl font-bold font-[family-name:var(--font-poppins)] text-foreground">
-                Denta<span className="text-primary">Care</span>
+                Skin<span className="text-primary">Glow</span>
               </span>
             </a>
 
@@ -118,7 +118,7 @@ export default function Navbar() {
             >
               <div className="flex items-center justify-between p-5 border-b border-border">
                 <span className="text-lg font-bold font-[family-name:var(--font-poppins)] text-foreground">
-                  Denta<span className="text-primary">Care</span>
+                  Skin<span className="text-primary">Glow</span>
                 </span>
                 <button
                   onClick={() => setMobileOpen(false)}

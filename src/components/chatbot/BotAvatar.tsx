@@ -37,7 +37,7 @@ export default function BotAvatar({ isOpen, size = "w-12 h-12" }: { isOpen: bool
           width="70"
           height="60"
           rx="30"
-          stroke="#2563EB"
+          stroke="#554c3aff"
           strokeWidth="3"
         />
 
@@ -48,7 +48,7 @@ export default function BotAvatar({ isOpen, size = "w-12 h-12" }: { isOpen: bool
           width="50"
           height="30"
           rx="15"
-          fill="#EEF2FF"
+          fill="#554c3aff"
         />
 
         {/* Eyes (Blinking) */}
@@ -57,7 +57,7 @@ export default function BotAvatar({ isOpen, size = "w-12 h-12" }: { isOpen: bool
           cy="50"
           rx="4"
           ry="4"
-          fill="#2563EB"
+          fill="#fafaf9ff"
           animate={{
             scaleY: [1, 0.1, 1],
           }}
@@ -73,7 +73,7 @@ export default function BotAvatar({ isOpen, size = "w-12 h-12" }: { isOpen: bool
           cy="50"
           rx="4"
           ry="4"
-          fill="#2563EB"
+          fill="#e0dcd3ff"
           animate={{
             scaleY: [1, 0.1, 1],
           }}
@@ -85,24 +85,24 @@ export default function BotAvatar({ isOpen, size = "w-12 h-12" }: { isOpen: bool
           }}
         />
 
-        {/* Smile */}
+        {/* Radiant Face */}
         <path
           d="M40 60C40 60 45 64 50 64C55 64 60 60 60 60"
-          stroke="#2563EB"
+          stroke="#f1eee7ff"
           strokeWidth="2"
           strokeLinecap="round"
         />
 
         {/* Antenna */}
-        <circle cx="50" cy="15" r="5" fill="#2563EB" />
-        <line x1="50" y1="20" x2="50" y2="15" stroke="#2563EB" strokeWidth="3" />
+        <circle cx="50" cy="15" r="5" fill="#554c3aff" />
+        <line x1="50" y1="20" x2="50" y2="15" stroke="#554c3aff" strokeWidth="3" />
         
         {/* Antenna Glow */}
         <motion.circle
           cx="50"
           cy="15"
           r="8"
-          fill="#2563EB"
+          fill="#554c3aff"
           animate={{ opacity: [0.2, 0.5, 0.2], scale: [1, 1.2, 1] }}
           transition={{ duration: 2, repeat: Infinity }}
         />
@@ -110,7 +110,7 @@ export default function BotAvatar({ isOpen, size = "w-12 h-12" }: { isOpen: bool
         {/* Tooth Icon on Side */}
         <path
           d="M80 65C80 62.7909 81.7909 61 84 61C86.2091 61 88 62.7909 88 65V68C88 70.2091 86.2091 72 84 72C81.7909 72 80 70.2091 80 68V65Z"
-          fill="#3B82F6"
+          fill="#554c3aff"
           opacity="0.8"
         />
       </svg>

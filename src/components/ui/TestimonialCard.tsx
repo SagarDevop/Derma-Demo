@@ -24,7 +24,7 @@ export default function TestimonialCard({
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "-30px" }}
       transition={{ duration: 0.5, delay: index * 0.1, ease: "easeOut" }}
-      className="bg-white/70 backdrop-blur-md border border-white/30 rounded-2xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 border-glow"
+      className="bg-white/70 backdrop-blur-md border border-white/30 rounded-3xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 border-glow"
     >
       <div className="flex items-center gap-1 mb-4">
         {Array.from({ length: 5 }).map((_, i) => (
@@ -43,7 +43,7 @@ export default function TestimonialCard({
         &ldquo;{review}&rdquo;
       </p>
       <div className="flex items-center gap-3">
-        <div className="w-10 h-10 rounded-full bg-gradient-to-br from-primary to-secondary flex items-center justify-center text-white font-semibold text-sm overflow-hidden border border-white/20">
+        <div className="w-10 h-10 rounded-full bg-gradient-to-br from-primary to-primary-dark flex items-center justify-center text-white font-semibold text-sm overflow-hidden border border-white/20">
           {avatar ? (
             <img src={avatar} alt={name} className="w-full h-full object-cover" />
           ) : (
@@ -52,7 +52,7 @@ export default function TestimonialCard({
         </div>
         <div>
           <p className="font-semibold text-foreground text-sm">{name}</p>
-          <p className="text-xs text-muted">Verified Patient</p>
+          <p className="text-xs text-muted">Verified Client</p>
         </div>
         <div className="ml-auto">
           <svg width="20" height="20" viewBox="0 0 24 24" className="text-muted-light">

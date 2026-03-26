@@ -6,10 +6,10 @@ import Container from "@/components/ui/Container";
 import SectionHeading from "@/components/ui/SectionHeading";
 
 const certifications = [
-  { icon: <GraduationCap size={18} />, text: "BDS, MDS — Prosthodontics" },
-  { icon: <Award size={18} />, text: "Fellow, International Congress of Oral Implantologists" },
-  { icon: <BadgeCheck size={18} />, text: "Member, Indian Dental Association" },
-  { icon: <Award size={18} />, text: "Advanced Training — Germany & USA" },
+  { icon: <GraduationCap size={18} />, text: "MD — Dermatology, Venereology & Leprosy" },
+  { icon: <Award size={18} />, text: "Fellow, American Academy of Dermatology" },
+  { icon: <BadgeCheck size={18} />, text: "Member, Indian Association of Dermatologists" },
+  { icon: <Award size={18} />, text: "Advanced Laser Training — UK & Singapore" },
 ];
 
 export default function DoctorProfile() {
@@ -20,8 +20,8 @@ export default function DoctorProfile() {
 
       <Container>
         <SectionHeading
-          title="Meet Your Doctor"
-          subtitle="Trusted by thousands for expert dental care with a gentle, patient-first approach."
+          title="Meet Your Dermatologist"
+          subtitle="Trusted by thousands for expert skin care with a personalized, clinical approach."
         />
 
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center max-w-5xl mx-auto">
@@ -35,8 +35,8 @@ export default function DoctorProfile() {
           >
             <div className="relative rounded-3xl overflow-hidden shadow-2xl aspect-[3/4]">
               <img
-                src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=600&q=80"
-                alt="Dr. Rajesh Kumar - Lead Dentist"
+                src="/images/doctor_sarah.png"
+                alt="Dr. Sarah Jenkins - Lead Dermatologist"
                 className="w-full h-full object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent" />
@@ -50,8 +50,8 @@ export default function DoctorProfile() {
               className="absolute -bottom-4 -right-4 sm:-bottom-6 sm:-right-6 glass-strong rounded-2xl p-5 shadow-lg animate-float"
             >
               <div className="text-center">
-                <span className="text-3xl font-bold text-primary">15+</span>
-                <p className="text-sm text-muted font-medium">Years of Excellence</p>
+                <span className="text-3xl font-bold text-primary">10+</span>
+                <p className="text-sm text-muted font-medium">Years of Expertise</p>
               </div>
             </motion.div>
           </motion.div>
@@ -65,27 +65,26 @@ export default function DoctorProfile() {
           >
             <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-secondary/10 text-secondary text-sm font-semibold mb-4">
               <BadgeCheck size={16} />
-              Lead Dental Surgeon
+              Consultant Dermatologist
             </div>
 
             <h3 className="text-3xl lg:text-4xl font-bold font-[family-name:var(--font-playfair)] text-foreground mb-2">
-              Dr. Rajesh Kumar
+              Dr. Sarah Jenkins
             </h3>
             <p className="text-muted font-medium mb-6">
-              BDS, MDS (Prosthodontics & Implantology)
+              MD, DNB (Dermatology & Cosmetology)
             </p>
 
             <p className="text-muted leading-relaxed mb-6">
-              With over 15 years of clinical experience, Dr. Kumar is a pioneer
-              in advanced implantology and cosmetic dentistry. He has
-              successfully treated over 5,000 patients and is known for his
-              gentle approach and commitment to pain-free dental care.
+              With over 10 years of clinical experience, Dr. Jenkins is a pioneer
+              in medical dermatology and aesthetic treatments. She has
+              successfully treated over 3,000 patients and is known for her
+              meticulous approach and commitment to skin health.
             </p>
             <p className="text-muted leading-relaxed mb-8">
-              Having trained at premier institutions in Germany and the United
-              States, Dr. Kumar brings world-class expertise to every procedure.
-              His philosophy is simple — every patient deserves a confident,
-              beautiful smile.
+              Having trained at premier institutions in the UK and Singapore, Dr.
+              Jenkins brings world-class expertise to every procedure. Her
+              philosophy is simple — everyone deserves healthy, radiant skin.
             </p>
 
             {/* Certifications */}

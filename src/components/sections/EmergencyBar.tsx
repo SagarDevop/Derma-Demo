@@ -11,16 +11,17 @@ export default function EmergencyBar() {
       
       <Container>
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6 text-white">
-          <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center animate-pulse">
-              <AlertTriangle size={20} />
+          <div className="flex items-center gap-4">
+            <div className="w-12 h-12 rounded-xl bg-white/20 flex items-center justify-center text-white shrink-0">
+              <AlertTriangle size={24} />
             </div>
-            <div>
-              <p className="font-bold text-lg font-[family-name:var(--font-poppins)]">
-                Dental Emergency?
-              </p>
-              <p className="text-white/80 text-sm">
-                Severe tooth pain? Don&apos;t wait — call us immediately!
+            <div className="flex flex-col gap-1">
+              <h2 className="text-xl sm:text-2xl font-bold text-white">
+                Skin Consultation?
+              </h2>
+              <p className="text-white/80 text-sm sm:text-base font-medium max-w-md line-clamp-2">
+                Speak with our specialist dermatologists for immediate guidance on 
+                rash, allergies, or acute skin concerns.
               </p>
             </div>
           </div>

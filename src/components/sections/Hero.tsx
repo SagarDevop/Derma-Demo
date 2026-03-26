@@ -6,9 +6,9 @@ import Button from "@/components/ui/Button";
 import Container from "@/components/ui/Container";
 
 const badges = [
-  { icon: <Award size={16} />, text: "15+ Years Experience", delay: 0.8 },
-  { icon: <Users size={16} />, text: "5,000+ Happy Patients", delay: 1.0 },
-  { icon: <Shield size={16} />, text: "ISO Certified Clinic", delay: 1.2 },
+  { icon: <Award size={16} />, text: "10+ Years Experience", delay: 0.8 },
+  { icon: <Users size={16} />, text: "3,000+ Happy Clients", delay: 1.0 },
+  { icon: <Shield size={16} />, text: "Certified Dermatologists", delay: 1.2 },
 ];
 
 export default function Hero() {
@@ -29,7 +29,7 @@ export default function Hero() {
             >
               <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 text-primary text-sm font-semibold mb-6">
                 <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
-                Advanced Dental Care
+                Premium Dermatology Clinic
               </span>
             </motion.div>
 
@@ -39,14 +39,14 @@ export default function Hero() {
               transition={{ duration: 0.7, delay: 0.15, ease: "easeOut" }}
               className="font-[family-name:var(--font-playfair)] text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.1] text-foreground"
             >
-              Transform Your{" "}
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">
-                Smile.
+              Reveal Your Natural{" "}
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-primary-dark">
+                Skin Glow.
               </span>
               <br />
-              Restore Your{" "}
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-secondary to-primary">
-                Confidence.
+              Expert Care for{" "}
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary-dark to-primary">
+                Lasting Radiance.
               </span>
             </motion.h1>
 
@@ -56,8 +56,8 @@ export default function Hero() {
               transition={{ duration: 0.7, delay: 0.3, ease: "easeOut" }}
               className="mt-6 text-lg text-muted leading-relaxed max-w-lg"
             >
-              Advanced, pain-free dental treatments with world-class care. Your
-              journey to the perfect smile begins here.
+              Luxury skin care backed by science. Advanced, personalized
+              treatments for a radiant, healthy complexion.
             </motion.p>
 
             <motion.div
@@ -71,7 +71,7 @@ export default function Hero() {
                 size="lg"
                 icon={<Calendar size={20} />}
               >
-                Book Appointment
+                Book Consultation
               </Button>
               <Button
                 href="https://wa.me/911234567890"
@@ -95,9 +95,9 @@ export default function Hero() {
                   {[0, 1, 2, 3].map((i) => (
                     <div
                       key={i}
-                      className="w-8 h-8 rounded-full border-2 border-white bg-gradient-to-br from-primary/30 to-secondary/30"
+                      className="w-8 h-8 rounded-full border-2 border-white bg-gradient-to-br from-primary/30 to-secondary/30 overflow-hidden"
                     >
-                      <img src={`/images/reviews/${i}.jpg`} alt="" className="w-8 h-8 rounded-full border-2" />
+                      <img src={`/images/reviews/client_${i + 1}.png`} alt="" className="w-full h-full object-cover" />
                     </div>
                   ))}
                 </div>
@@ -120,8 +120,8 @@ export default function Hero() {
               <div className="relative w-full aspect-[4/3] rounded-3xl overflow-hidden shadow-2xl">
                 <div className="absolute inset-0 bg-gradient-to-br from-primary/20 via-transparent to-secondary/20" />
                 <img
-                  src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=800&q=80"
-                  alt="Modern dental clinic with advanced equipment"
+                  src="/images/hero_dermatology.png"
+                  alt="Luxury skincare treatment in a modern clinic"
                   className="w-full h-full object-cover"
                 />
               </div>

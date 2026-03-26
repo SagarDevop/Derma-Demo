@@ -1,12 +1,14 @@
 "use client";
 
 import {
-  Stethoscope,
-  Smile,
-  Zap,
-  ScanLine,
   Sparkles,
-  HeartPulse,
+  Zap,
+  Activity,
+  Wind,
+  Sun,
+  ShieldCheck,
+  UserCheck,
+  Droplets,
 } from "lucide-react";
 import Container from "@/components/ui/Container";
 import SectionHeading from "@/components/ui/SectionHeading";
@@ -14,46 +16,46 @@ import ServiceCard from "@/components/ui/ServiceCard";
 
 const services = [
   {
-    icon: <ScanLine size={20} />,
-    title: "Invisalign & Braces",
-    image: "/images/services/invisalign.png",
-    description:
-      "Straighten your teeth discreetly with clear aligners or traditional braces. Customized treatment plans for every smile.",
+    icon: <Droplets size={24} />,
+    title: "Advanced Acne Treatment",
+    description: "Targeted medical solutions for persistent acne and scarring. Restore clarity to your skin.",
+    image: "/images/services/acne.png",
   },
   {
-    icon: <HeartPulse size={20} />,
-    title: "Root Canal Treatment",
-    image: "/images/services/root-canal.png",
-    description:
-      "Pain-free endodontic procedures using advanced rotary technology. Save your natural teeth with expert precision.",
+    icon: <Sparkles size={24} />,
+    title: "Laser Skin Rejuvenation",
+    description: "Next-gen laser therapy to improve skin texture, tone, and collagen production.",
+    image: "/images/services/laser.png",
   },
   {
-    icon: <Stethoscope size={20} />,
-    title: "Dental Implants",
-    image: "/images/services/dental-implants.png",
-    description:
-      "Permanent, natural-looking tooth replacements with titanium implants. Restore your bite and confidence.",
+    icon: <Activity size={24} />,
+    title: "Anti-Aging Therapy",
+    description: "Advanced solutions including Botox, fillers, and firming treatments for a youthful glow.",
+    image: "/images/services/antiaging.png",
   },
   {
-    icon: <Sparkles size={20} />,
-    title: "Teeth Whitening",
-    image: "/images/services/teeth-whitening.png",
-    description:
-      "Professional in-office whitening for a brighter, radiant smile. See results in just one visit.",
+    icon: <Wind size={24} />,
+    title: "Hydrafacial Therapy",
+    description: "A professional, medical-grade skin resurfacing treatment for instant radiance.",
+    image: "/images/services/hydra.png",
   },
   {
-    icon: <Smile size={20} />,
-    title: "Smile Makeover",
-    image: "/images/services/smile-makeover.png",
-    description:
-      "Complete smile transformation combining veneers, bonding, and contouring. Design your dream smile.",
+    icon: <Sun size={24} />,
+    title: "Pigmentation Correction",
+    description: "Effective treatment plans for sun damage, melasma, and uneven skin tones.",
+    image: "/images/services/antiaging.png",
   },
   {
-    icon: <Zap size={20} />,
-    title: "Laser Dentistry",
-    image: "/images/services/laser-dentistry.png",
-    description:
-      "Minimally invasive laser treatments for gum disease, fillings, and more. Faster healing, less discomfort.",
+    icon: <ShieldCheck size={24} />,
+    title: "Skin Allergy Treatment",
+    description: "Comprehensive testing and expert care for eczema, psoriasis, and sensitive skin.",
+    image: "/images/services/acne.png",
+  },
+  {
+    icon: <UserCheck size={24} />,
+    title: "Hair & Scalp Treatment",
+    description: "Medical-grade solutions for hair loss and scalp health with visible results.",
+    image: "/images/services/laser.png",
   },
 ];
 
@@ -65,8 +67,8 @@ export default function Services() {
 
       <Container>
         <SectionHeading
-          title="Our Dental Services"
-          subtitle="Comprehensive dental care using the latest technology and techniques. Every treatment is tailored to your unique needs."
+          title="Premium Skin Treatments"
+          subtitle="Comprehensive dermatology care using the latest technology and techniques. Every treatment is tailored to your unique skin needs."
         />
 
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">

@@ -24,23 +24,23 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: "DentaCare Premium | Best Dentist in Your City",
+  title: "SkinGlow Premium | Luxury Dermatology & Skincare",
   description:
-    "Advanced, pain-free dental treatments with world-class care. Transform your smile with our expert dental team. Serving patients with 15+ years of experience.",
+    "Advanced, personalized skincare treatments with world-class care. Reveal your natural glow with our expert dermatology team. Serving patients with 10+ years of experience.",
   keywords: [
-    "best dentist",
-    "dental clinic",
-    "teeth whitening",
-    "dental implants",
-    "root canal treatment",
-    "smile makeover",
-    "invisalign",
-    "braces",
+    "best dermatologist",
+    "skin clinic",
+    "acne treatment",
+    "laser skin rejuvenation",
+    "anti-aging therapy",
+    "hydrafacial",
+    "pigmentation correction",
+    "luxury skincare",
   ],
   openGraph: {
-    title: "DentaCare Premium | Transform Your Smile",
+    title: "SkinGlow Premium | Reveal Your Natural Glow",
     description:
-      "Advanced, pain-free dental treatments with world-class care.",
+      "Advanced, personalized skincare treatments with world-class care.",
     type: "website",
   },
 };
@@ -55,7 +55,7 @@ export default function RootLayout({
       lang="en"
       className={`${inter.variable} ${poppins.variable} ${playfair.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col bg-background text-foreground font-sans">
+      <body className="min-h-full flex flex-col bg-background text-foreground font-sans" suppressHydrationWarning>
         {children}
         <ChatWidget />
       </body>

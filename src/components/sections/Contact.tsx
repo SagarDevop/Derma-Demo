@@ -19,7 +19,7 @@ const contactInfo = [
   {
     icon: <Mail size={22} />,
     title: "Email Us",
-    lines: ["hello@dentacare.in", "appointments@dentacare.in"],
+    lines: [["hello@skinglow.in"], ["appointments@skinglow.in"]],
   },
   {
     icon: <Clock size={22} />,
@@ -83,7 +83,7 @@ export default function Contact() {
                 allowFullScreen
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                title="DentaCare Clinic Location"
+                title="SkinGlow Clinic Location"
               />
             </div>
           </motion.div>

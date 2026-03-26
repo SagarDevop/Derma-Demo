@@ -1,23 +1,25 @@
 @import "tailwindcss";
 
 @theme inline {
-  --color-primary: #2563EB;
-  --color-primary-dark: #1d4ed8;
-  --color-primary-light: #3b82f6;
-  --color-secondary: #10B981;
-  --color-secondary-dark: #059669;
-  --color-background: #F8FAFC;
-  --color-foreground: #0F172A;
-  --color-muted: #64748B;
-  --color-muted-light: #94a3b8;
-  --color-card: rgba(255, 255, 255, 0.7);
-  --color-card-solid: #ffffff;
-  --color-border: #e2e8f0;
-  --color-emergency: #dc2626;
-  --color-emergency-dark: #b91c1c;
+  --color-primary: #C48A6A;
+  --color-primary-dark: #A36E52;
+  --color-primary-light: #D9AC94;
+  --color-secondary: #E8CFC1;
+  --color-secondary-dark: #D4B4A2;
+  --color-background: #FFF6F2;
+  --color-foreground: #2B2B2B;
+  --color-muted: #6B6B6B;
+  --color-muted-light: #A3A3A3;
+  --color-card: rgba(232, 207, 193, 0.4);
+  --color-card-solid: #E8CFC1;
+  --color-border: #D4B4A2;
+  --color-emergency: #C48A6A;
+  --color-emergency-dark: #A36E52;
   --font-heading: var(--font-playfair);
   --font-sans: var(--font-inter);
   --font-display: var(--font-poppins);
+  --radius-xl: 24px;
+  --radius-2xl: 32px;
 }
 
 /* Smooth Scrolling */
@@ -54,26 +56,26 @@ body {
 
 /* Glassmorphism Utility */
 .glass {
-  background: rgba(255, 255, 255, 0.65);
+  background: rgba(255, 246, 242, 0.65);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(255, 255, 255, 0.3);
+  border: 1px solid rgba(196, 138, 106, 0.1);
 }
 
 .glass-strong {
-  background: rgba(255, 255, 255, 0.85);
+  background: rgba(255, 246, 242, 0.85);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
-  border: 1px solid rgba(255, 255, 255, 0.4);
+  border: 1px solid rgba(196, 138, 106, 0.2);
 }
 
 /* Glow Effects */
-.glow-blue {
-  box-shadow: 0 0 20px rgba(37, 99, 235, 0.3);
+.glow-primary {
+  box-shadow: 0 0 20px rgba(196, 138, 106, 0.2);
 }
 
-.glow-emerald {
-  box-shadow: 0 0 20px rgba(16, 185, 129, 0.3);
+.glow-secondary {
+  box-shadow: 0 0 20px rgba(232, 207, 193, 0.2);
 }
 
 /* Border Glow Hover */
@@ -82,8 +84,8 @@ body {
 }
 
 .border-glow:hover {
-  border-color: rgba(37, 99, 235, 0.4);
-  box-shadow: 0 0 30px rgba(37, 99, 235, 0.1), 0 10px 40px rgba(0, 0, 0, 0.06);
+  border-color: rgba(196, 138, 106, 0.3);
+  box-shadow: 0 0 30px rgba(196, 138, 106, 0.08), 0 10px 40px rgba(0, 0, 0, 0.04);
 }
 
 /* Floating Animation */
@@ -107,8 +109,8 @@ body {
 
 /* Pulse Glow */
 @keyframes pulse-glow {
-  0%, 100% { box-shadow: 0 0 20px rgba(37, 99, 235, 0.2); }
-  50% { box-shadow: 0 0 30px rgba(37, 99, 235, 0.4); }
+  0%, 100% { box-shadow: 0 0 20px rgba(196, 138, 106, 0.15); }
+  50% { box-shadow: 0 0 30px rgba(196, 138, 106, 0.3); }
 }
 
 .animate-pulse-glow {
@@ -117,6 +119,15 @@ body {
 
 /* Selection */
 ::selection {
-  background-color: rgba(37, 99, 235, 0.2);
+  background-color: rgba(196, 138, 106, 0.15);
   color: var(--color-foreground);
+}
+
+/* Helper to hide scrollbar but keep functionality */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
 }

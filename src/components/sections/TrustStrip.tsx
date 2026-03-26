@@ -6,9 +6,9 @@ import { Clock, Users, Star, ShieldCheck } from "lucide-react";
 import Container from "@/components/ui/Container";
 
 const stats = [
-  { icon: <Clock size={24} />, value: 15, suffix: "+", label: "Years Experience" },
-  { icon: <Users size={24} />, value: 5000, suffix: "+", label: "Happy Patients" },
-  { icon: <Star size={24} />, value: 4.9, suffix: "★", label: "Patient Rating", isDecimal: true },
+  { icon: <Clock size={24} />, value: 10, suffix: "+", label: "Years Experience" },
+  { icon: <Users size={24} />, value: 3000, suffix: "+", label: "Happy Clients" },
+  { icon: <Star size={24} />, value: 4.9, suffix: "★", label: "Client Rating", isDecimal: true },
   { icon: <ShieldCheck size={24} />, value: 100, suffix: "%", label: "Safe Procedures" },
 ];
 

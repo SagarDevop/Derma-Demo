@@ -16,7 +16,7 @@ export default function ChatWidget() {
   const [isOpen, setIsOpen] = useState(false);
   const [showGreeting, setShowGreeting] = useState(false);
   const [messages, setMessages] = useState<Message[]>([
-    { role: "bot", content: "Hello! I'm your Dental Assistant. How can I help you today? 👋" },
+    { role: "bot", content: "Hello! I'm your SkinGlow Assistant. How can I help you with your skin concerns today? 👋" },
   ]);
   const [input, setInput] = useState("");
   const [isLoading, setIsLoading] = useState(false);
@@ -147,7 +147,7 @@ export default function ChatWidget() {
                   <BotAvatar isOpen={true} size="w-10 h-10" />
                 </div>
                 <div>
-                  <h3 className="font-bold text-lg">Dental Assistant</h3>
+                  <h3 className="font-bold text-lg">SkinGlow Assistant</h3>
                   <div className="flex items-center gap-1.5 text-xs text-secondary-light">
                     <span className="w-2 h-2 rounded-full bg-secondary animate-pulse" />
                     Online

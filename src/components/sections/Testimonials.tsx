@@ -7,39 +7,39 @@ import TestimonialCard from "@/components/ui/TestimonialCard";
 const testimonials = [
   {
     name: "Priya Sharma",
-    review:
-      "I was terrified of dental treatments, but Dr. Kumar made me feel completely at ease. My smile makeover turned out absolutely beautiful. Highly recommend!",
+    review: "I was struggling with adult acne for years, but Dr. Jenkins' treatment plan worked wonders. My skin has never looked clearer. Truly life-changing!",
     rating: 5,
+    avatar: "/images/reviews/client_1.png",
   },
   {
     name: "Amit Patel",
-    review:
-      "Got dental implants done here and the results are incredible. The whole process was painless and the staff was extremely professional. Best clinic in the city!",
+    review: "The laser skin rejuvenation treatment surpassed my expectations. The clinic is ultra-modern and the results are visible from the first session.",
     rating: 5,
+    avatar: "/images/reviews/client_2.png",
   },
   {
     name: "Sneha Reddy",
-    review:
-      "The teeth whitening procedure took only 45 minutes and the results were amazing! My teeth are several shades brighter. The clinic is so clean and modern.",
+    review: "The Hydrafacial was so relaxing and my skin was glowing instantly! Perfect for prep before a big event. Highly recommend SkinGlow!",
     rating: 5,
+    avatar: "/images/reviews/client_3.png",
   },
   {
     name: "Rahul Verma",
-    review:
-      "Had a root canal done without any pain whatsoever. Dr. Kumar's expertise is unmatched. The advanced equipment they use really makes a difference.",
+    review: "Consulted for a persistent skin allergy and the diagnosis was spot on. The prescribed routine is gentle and effective. Best skincare clinic!",
     rating: 5,
+    avatar: "/images/reviews/client_4.png",
   },
   {
     name: "Meera Joshi",
-    review:
-      "My Invisalign journey has been smooth and comfortable. The team tracks my progress carefully and the results are already showing. Love this place!",
-    rating: 4,
+    review: "My anti-aging journey has been amazing. The treatments are subtle yet effective, giving me a naturally refreshed look. Love the aesthetic here!",
+    rating: 5,
+    avatar: "/images/reviews/client_5.png",
   },
   {
     name: "Vikram Singh",
-    review:
-      "From emergency treatment to regular checkups, DentaCare has been our family's go-to clinic for 3 years. The quality of care is consistently excellent.",
+    review: "Excellent care for hair loss concerns. The PRP sessions are handled with great professionalism and I'm already seeing new growth. Thank you!",
     rating: 5,
+    avatar: "/images/reviews/client_6.png",
   },
 ];
 
@@ -48,8 +48,8 @@ export default function Testimonials() {
     <section id="reviews" className="py-20 lg:py-28 bg-gradient-to-b from-white to-background overflow-hidden">
       <Container>
         <SectionHeading
-          title="What Our Patients Say"
-          subtitle="Real reviews from real patients. Our commitment to excellence speaks through their experiences."
+          title="What Our Clients Say"
+          subtitle="Real outcomes for real people. Our commitment to skin health speaks through their radiance."
         />
 
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -59,7 +59,7 @@ export default function Testimonials() {
               name={t.name}
               review={t.review}
               rating={t.rating}
-              avatar={`/images/reviews/${i % 4}.jpg`}
+              avatar={t.avatar}
               index={i}
             />
           ))}
